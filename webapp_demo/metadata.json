@@ -1,0 +1,6 @@
+{
+  "name": "HashGuard — Offline Password Security Audit Toolkit",
+  "description": "Defensive offline password hash auditing, NIST SP 800-63B compliance analysis, strength estimation, and Python 3 portfolio workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

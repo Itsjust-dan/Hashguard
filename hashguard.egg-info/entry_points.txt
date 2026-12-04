@@ -1,0 +1,2 @@
+[console_scripts]
+hashguard = hashguard.cli:main

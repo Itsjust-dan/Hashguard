@@ -1,0 +1,27 @@
+# HashGuard Default Rule File (Hashcat-compatible subset)
+# ':' = identity | 'c' = capitalize | 'u' = upper | 'l' = lower
+# 't' = toggle case | 'r' = reverse | 'd' = duplicate
+# '$X' = append X | '^X' = prepend X | 'sXY' = substitute X->Y
+
+:
+c
+u
+l
+t
+r
+d
+$1
+$!
+$1 $2 $3
+c $1
+c $!
+c $1 $2 $3
+c $2 $0 $2 $4 $!
+c $2 $0 $2 $5 $!
+c $2 $0 $2 $6 $!
+sa@
+se3
+si1
+so0
+ss$
+c sa@ se3 $!
