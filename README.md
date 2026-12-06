@@ -1,5 +1,10 @@
 # HashGuard — Offline Password Security Audit Toolkit
 
+[![CI](https://github.com/Itsjust-dan/Hashguard/actions/workflows/ci.yml/badge.svg)](https://github.com/Itsjust-dan/Hashguard/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+**[🔗 Try the interactive browser demo](https://hashguard-demo.vercel.app)** — no install needed.
+
 > **AUTHORIZED DEFENSIVE USE ONLY**
 > HashGuard is a strictly offline defensive security auditing toolkit. It operates
 > **only** on password hashes you own, exported from systems you administer, or are
@@ -65,6 +70,16 @@ pip install -e .
 
 ---
 
+## Running Tests
+
+```bash
+pytest -v
+```
+
+All tests run automatically on every push via GitHub Actions (see badge above).
+
+---
+
 ## Quick Usage & Sample Output
 
 ```bash
@@ -82,11 +97,26 @@ Patterns: CapitalizedWord + Digits + Symbol mutation template
 MD5 (local CPU): < 1 ms | Argon2id (64MiB, t=3): 4.8 days
 ```
 
+**Launch the local audit dashboard:**
+
+```bash
+hashguard web --port 8080
+```
+
+Then open `http://127.0.0.1:8080` to run audits from a browser UI, strictly on localhost.
+
 ---
 
 ## Known Limitations
 
 - **In-Browser Demo vs. Python CLI (Argon2 Verification)**: The companion browser-based TypeScript UI (for instant interactive try-it-in-browser demos) parses and audits Argon2 parameters (`$argon2id$`, `m=`, `t=`, `p=`) but stubs out full Argon2 hash verification because web browsers do not ship a native Argon2 implementation. The installable Python 3 package and CLI (`hashguard/hashing.py`) perform full, real Argon2id verification via `argon2-cffi`.
+
+---
+
+## Author
+
+Built by [Dan Adejinmi](https://github.com/Itsjust-dan) — Computer Science Graduate.
+[Portfolio](https://danthedev.vercel.app) · [GitHub](https://github.com/Itsjust-dan)
 
 ---
 
